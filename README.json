@@ -197,7 +197,7 @@
                 "open_issues": 9,
                 "owner": "chrislennon",
                 "repo": "Crypto-Touchbar-App",
-                "stars": 155,
+                "stars": 154,
                 "topics": [
                   "bettertouchtool",
                   "bitcoin",
@@ -434,7 +434,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T16:26:36.356Z",
+    "last_updated": "2027-01-02T01:44:23.703Z",
     "original_repository_info": {
       "archived": false,
       "description": "An curated list of awesome BetterTouchTool configs.",
